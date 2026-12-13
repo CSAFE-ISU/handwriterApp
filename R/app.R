@@ -152,22 +152,22 @@ handwriterApp <- function(...){
                                                                        shiny::navbarMenu("More",
                                                                                          shiny::tabPanel( 
                                                                                            "About",
-                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "about.HTML", package = "handwriterApp"))
+                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "about.html", package = "handwriterApp"))
                                                                                          ),
                                                                                          
                                                                                          shiny::tabPanel( 
                                                                                            "Permitted Use",
-                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "permitted_use.HTML", package = "handwriterApp"))
+                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "permitted_use.html", package = "handwriterApp"))
                                                                                          ),
                                                                                          
                                                                                          shiny::tabPanel(
                                                                                            "Contact",
-                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "contact.HTML", package = "handwriterApp"))
+                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "contact.html", package = "handwriterApp"))
                                                                                          ),
                                                                                          
                                                                                          shiny::tabPanel(
                                                                                            "License",
-                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "license.HTML", package = "handwriterApp"))
+                                                                                           shiny::includeHTML(system.file(file.path("extdata", "HTML"), "LICENSE.html", package = "handwriterApp"))
                                                                                          )
                                                                        )
                                                                        
